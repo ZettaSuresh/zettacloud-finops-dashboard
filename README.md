@@ -62,7 +62,7 @@ ZettaCloud
 
 Cloud FinOps | DevOps CI/CD Automation
 Dashboard Screenshots
-1
-2
+1.png – Dashboard overview
+2.png – Cost optimization and budget monitoring
 
 Website: https://sureshcreator.github.io/zettacloud-website/
