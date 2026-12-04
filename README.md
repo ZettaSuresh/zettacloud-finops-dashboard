@@ -61,5 +61,8 @@ Developed by
 ZettaCloud
 
 Cloud FinOps | DevOps CI/CD Automation
+Dashboard Screenshots
+1
+2
 
 Website: https://sureshcreator.github.io/zettacloud-website/
