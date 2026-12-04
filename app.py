@@ -75,7 +75,7 @@ st.divider()
 # Load Billing Data
 # ---------------------------------
 
-df = pd.read_csv("data/cloud_costs.csv")
+df = pd.read_csv("cloud_costs.csv")
 
 df["Cost"] = pd.to_numeric(df["Cost"], errors="coerce")
 df = df.dropna(subset=["Cost"])
